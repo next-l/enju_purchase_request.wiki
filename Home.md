@@ -41,4 +41,6 @@ class ApplicationController < ActionController::Base
 end
 ```
 
-その後、アプリケーションを再起動します。
+その後、アプリケーションを再起動します。メニューの「図書館の管理」->「システムの設定」->「資料」に、「購入リクエスト」と「発注リスト」が表示されていることを確認してください。
+
+![image](https://user-images.githubusercontent.com/11428/159161197-53026a8f-c7a5-4ce0-afa4-32da00498a30.png)
